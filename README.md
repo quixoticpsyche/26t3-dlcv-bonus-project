@@ -1,6 +1,6 @@
 # From One Flat Image to Editable Layers
 
-Bonus project for DA5006 (Deep Learning for Computer Vision).
+Bonus project for DA5006 (Deep Learning for Computer Vision). **Full report: [report.pdf](report.pdf)** (8 pages).
 
 This tool splits one flat image into layers: each object gets its own transparent PNG, sorted from near to far, and the
 background behind the objects is filled in. After that you can remove, move or swap objects. It works on photos, anime
